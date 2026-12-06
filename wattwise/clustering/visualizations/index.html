@@ -22,8 +22,8 @@
       margin: 40px auto;
       padding: 0 24px;
       font-family: system-ui, sans-serif;
-      color: #1b2938;
-      background: #f8fafb;
+      color: #263238;
+      background: #f7f9fb;
     }
 
     h1 { margin-bottom: 8px; }
@@ -31,7 +31,7 @@
     #status:empty { display: none; }
 
     .note {
-      color: #4d5e6e;
+      color: #667085;
       font-size: 14px;
       line-height: 1.6;
     }
@@ -48,6 +48,7 @@
       background: white;
       border: 1px solid #e2e7ed;
       border-radius: 16px;
+      box-shadow: inset 0 3px var(--color);
     }
 
     .card h2 {
@@ -85,10 +86,10 @@
     .share span {
       font-size: 14px;
       font-weight: 400;
-      color: #4d5e6e;
+      color: #667085;
     }
 
-    .axis text { fill: #4d5e6e; }
+    .axis text { fill: #667085; }
     .axis path, .axis line { stroke: #dce2e8; }
     .grid line { stroke: #eef2f5; }
     .grid path { display: none; }
@@ -98,7 +99,7 @@
       width: 14px;
       height: 14px;
       margin-right: 6px;
-      background: #e8eff5;
+      background: #ffe8bd;
       vertical-align: middle;
     }
 
@@ -117,7 +118,7 @@
     #peak-chart svg { min-width: 820px; }
     #peak-chart .row { cursor: pointer; }
     #peak-chart .row:focus-visible { outline: none; }
-    #peak-chart .row:focus-visible .row-bg { stroke: #1b2938; stroke-width: 2; }
+    #peak-chart .row:focus-visible .row-bg { stroke: #263238; stroke-width: 2; }
 
     .home-bar {
       display: flex;
@@ -130,7 +131,7 @@
     select, button {
       font: inherit;
       font-size: 14px;
-      color: #1b2938;
+      color: #263238;
       background: white;
       border: 1px solid #d5dde4;
       border-radius: 10px;
@@ -139,7 +140,7 @@
 
     button { cursor: pointer; }
     button:hover, select:hover { border-color: #a8b5bf; }
-    button:focus-visible, select:focus-visible { outline: 2px solid #3d7583; outline-offset: 2px; }
+    button:focus-visible, select:focus-visible { outline: 2px solid #1685b0; outline-offset: 2px; }
     select { max-width: 100%; }
 
     .controls {
@@ -153,7 +154,7 @@
     .range {
       margin-left: auto;
       font-size: 14px;
-      color: #4d5e6e;
+      color: #667085;
       font-variant-numeric: tabular-nums;
     }
 
@@ -166,7 +167,7 @@
 
     .chart-label {
       font-size: 13px;
-      color: #4d5e6e;
+      color: #667085;
       margin: 12px 0 4px;
       display: flex;
       flex-wrap: wrap;
@@ -178,7 +179,7 @@
     .ramp > span { flex: 1; }
 
     #focus svg text, #temps svg text, #context svg text { font-size: 11px; }
-    #temps svg text.room { fill: #4d5e6e; }
+    #temps svg text.room { fill: #667085; }
 
     .side {
       display: grid;
@@ -194,7 +195,7 @@
       gap: 8px;
       align-items: center;
     }
-    .legend .row span:nth-child(n+3) { color: #4d5e6e; text-align: right; font-variant-numeric: tabular-nums; }
+    .legend .row span:nth-child(n+3) { color: #667085; text-align: right; font-variant-numeric: tabular-nums; }
     .legend .head { font-size: 12px; }
     .legend .total { border-top: 1px solid #e2e7ed; padding-top: 6px; margin-top: 4px; font-weight: 600; }
     .sw { width: 14px; height: 14px; border-radius: 4px; }
@@ -202,8 +203,8 @@
     .routine-key { display: grid; gap: 4px; font-size: 14px; }
     .routine-key div { display: flex; gap: 8px; align-items: center; }
 
-    .day-type { font-size: 14px; color: #4d5e6e; margin: 0; }
-    .day-type b { color: #1b2938; }
+    .day-type { font-size: 14px; color: #667085; margin: 0; }
+    .day-type b { color: #263238; }
 
     .tip {
       position: fixed;
@@ -213,38 +214,38 @@
       border-radius: 10px;
       padding: 9px 12px;
       font-size: 13px;
-      box-shadow: 0 1px 2px rgba(27, 41, 56, .05);
+      box-shadow: 0 1px 2px rgba(38, 50, 56, .12);
       z-index: 10;
       min-width: 190px;
     }
     .tip div { display: flex; justify-content: space-between; gap: 14px; }
-    .tip .muted { color: #4d5e6e; }
+    .tip .muted { color: #667085; }
 
     .solar-controls { display: flex; flex-wrap: wrap; gap: 10px 22px; margin: 16px 0 4px; }
     .solar-controls .group { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
-    .solar-controls button[aria-pressed="true"] { background: #1b2938; color: white; border-color: #1b2938; }
+    .solar-controls button[aria-pressed="true"] { background: #263238; color: white; border-color: #263238; }
     .solar-sub { margin: 28px 0 6px; font-size: 19px; }
     .solar-area { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 24px; align-items: start; }
     #solar-map { height: 440px; border-radius: 12px; border: 1px solid #e2e7ed; z-index: 0; }
     #solar-map svg { width: auto; }  /* undo the page-wide svg { width: 100% } inside Leaflet */
-    .leaflet-tooltip.area-label { font: 12px system-ui, sans-serif; color: #1b2938; padding: 4px 8px;
-      border-radius: 8px; border-color: #d5dde4; box-shadow: 0 1px 2px rgba(27, 41, 56, .05); }
+    .leaflet-tooltip.area-label { font: 12px system-ui, sans-serif; color: #263238; padding: 4px 8px;
+      border-radius: 8px; border-color: #d5dde4; box-shadow: 0 1px 2px rgba(38, 50, 56, .12); }
     .leaflet-tooltip.area-label b { font-size: 13px; }
-    #area-detail dl button { font: inherit; font-size: 14px; border: 0; padding: 0; background: none; color: #3d7583;
+    #area-detail dl button { font: inherit; font-size: 14px; border: 0; padding: 0; background: none; color: #1685b0;
       cursor: pointer; text-align: left; }
     #area-detail dl button:hover { text-decoration: underline; }
-    .map-key { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; font-size: 13px; color: #4d5e6e; margin: 0 0 6px; }
+    .map-key { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; font-size: 13px; color: #667085; margin: 0 0 6px; }
     .map-key .ramp { width: 120px; }
     #solar-homes-plot { overflow-x: auto; }
     #solar-homes-plot svg { min-width: 640px; }
     #solar-homes-plot circle { cursor: pointer; }
     .dot-key { display: inline-block; width: 11px; height: 11px; border-radius: 50%; vertical-align: middle; margin: 0 4px 0 10px; }
     #area-detail h4 { margin: 4px 0 2px; font-size: 20px; }
-    #area-detail .big { font-size: 30px; font-weight: 700; color: #3c715f; margin: 10px 0 0; }
+    #area-detail .big { font-size: 30px; font-weight: 700; color: #159b83; margin: 10px 0 0; }
     #area-detail dl { display: grid; grid-template-columns: 1fr auto; gap: 6px 12px; font-size: 14px; margin: 14px 0 0; }
-    #area-detail dt { color: #4d5e6e; }
+    #area-detail dt { color: #667085; }
     #area-detail dd { margin: 0; text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
-    .run-banner { font-size: 14px; color: #1b2938; background: #eef3f6; border-radius: 10px; padding: 8px 12px; margin: 10px 0 0; }
+    .run-banner { font-size: 14px; color: #263238; background: #eef3f6; border-radius: 10px; padding: 8px 12px; margin: 10px 0 0; }
     .run-banner:empty { display: none; }
     .run-banner button { margin-left: 8px; font-size: 13px; padding: 2px 10px; }
     .card .run-range { margin-top: 6px; }
@@ -255,8 +256,8 @@
     .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin: 14px 0 4px; }
     .tile { border: 1px solid #e2e7ed; border-radius: 12px; padding: 12px 14px; }
     .tile .v { font-size: 26px; font-weight: 700; font-variant-numeric: tabular-nums; }
-    .tile .l { font-size: 13px; color: #4d5e6e; }
-    .tile.money .v { color: #3c715f; }
+    .tile .l { font-size: 13px; color: #667085; }
+    .tile.money .v { color: #159b83; }
     #solar-months, #solar-bars { overflow-x: auto; }
     #solar-months svg, #solar-bars svg { min-width: 640px; }
     #solar-bars .row { cursor: default; }
@@ -264,7 +265,7 @@
     .intro { margin-top: 24px; display: grid; gap: 16px; }
     .intro h2 { margin: 0; font-size: 22px; }
     .intro p { margin: 0; }
-    .answer { font-size: 16px; line-height: 1.45; background: #f0f4f7; border: 1px solid #e2e7ed; border-radius: 8px; padding: 12px 16px; }
+    .answer { font-size: 16px; line-height: 1.45; background: #fff7e6; border: 1px solid #e2e7ed; border-radius: 8px; padding: 12px 16px; }
     @media (max-width: 860px) {
       .app-layout { grid-template-columns: 1fr; }
       .solar-area { grid-template-columns: 1fr; }
@@ -334,7 +335,7 @@
     <p class="note">Previous and Next step through days matching the selected routine.</p>
 
     <div class="home-bar">
-      <label for="home" class="note" style="font-weight:600;color:#1b2938">Home</label>
+      <label for="home" class="note" style="font-weight:600;color:#263238">Home</label>
       <select id="home"></select>
       <span class="note" id="facts"></span>
     </div>
@@ -397,21 +398,21 @@
     <h3 class="solar-sub">Solar coverage by home</h3>
     <div class="chart-label">
       <span class="dot-key" style="background:#3a6ea5;margin-left:0"></span>house or bungalow
-      <span class="dot-key" style="background:#6d5b87"></span>flat
-      <span class="dot-key" style="background:white;border:2px solid #4d5e6e"></span>hollow: part year only
+      <span class="dot-key" style="background:#d08a3a"></span>flat
+      <span class="dot-key" style="background:white;border:2px solid #667085"></span>hollow: part year only
     </div>
     <div id="solar-homes-plot"></div>
     <div class="home-bar" style="margin-top:6px">
-      <label for="solar-home" class="note" style="font-weight:600;color:#1b2938">Home</label>
+      <label for="solar-home" class="note" style="font-weight:600;color:#263238">Home</label>
       <select id="solar-home"></select>
       <span class="note" id="solar-home-facts"></span>
     </div>
     <div class="tiles" id="solar-tiles"></div>
     <h3 class="solar-sub">Monthly generation and use</h3>
     <div class="chart-label">
-      <span class="sw" style="background:#718bba;display:inline-block"></span>solar generated
-      <span class="sw" style="background:#3c715f;display:inline-block"></span>used at home (bill saving)
-      <span class="sw" style="background:#1b2938;display:inline-block;height:3px"></span>home’s use
+      <span class="sw" style="background:#f2c94c;display:inline-block"></span>solar generated
+      <span class="sw" style="background:#159b83;display:inline-block"></span>used at home (bill saving)
+      <span class="sw" style="background:#263238;display:inline-block;height:3px"></span>home’s use
     </div>
     <div id="solar-months"></div>
     <p class="note" id="solar-home-note"></p>
@@ -438,11 +439,11 @@
 
     // These names match the five clusters exported for viz1.html.
     const routines = {
-      0: { name: "Mid-morning peaker", description: "A broad morning peak around 8–11 am.", color: "#3d7583" },
-      1: { name: "Late-evening peaker", description: "Most active in the evening, around 7–11 pm.", color: "#6d5b87" },
-      2: { name: "Steady / daytime use", description: "A relatively even profile with a broad daytime rise.", color: "#3c715f" },
-      3: { name: "Early-evening peaker", description: "A strong peak within the 5–8 pm window.", color: "#2c5680" },
-      4: { name: "Sharp morning peaker", description: "A concentrated spike around 7–8 am.", color: "#914e69" }
+      0: { name: "Mid-morning peaker", description: "A broad morning peak around 8–11 am.", color: "#1685b0" },
+      1: { name: "Late-evening peaker", description: "Most active in the evening, around 7–11 pm.", color: "#8864bc" },
+      2: { name: "Steady / daytime use", description: "A relatively even profile with a broad daytime rise.", color: "#159b83" },
+      3: { name: "Early-evening peaker", description: "A strong peak within the 5–8 pm window.", color: "#c78308" },
+      4: { name: "Sharp morning peaker", description: "A concentrated spike around 7–8 am.", color: "#cc6699" }
     };
 
     const fmtDay = d3.utcFormat("%Y-%m-%d");
@@ -531,10 +532,10 @@
 
         const svg = card.append("svg").attr("viewBox", `0 0 ${width} ${height}`).attr("role", "img")
           .attr("aria-label", `${routine.name}: average profile and percentile band`);
-        svg.append("text").attr("x", margin.left).attr("y", 12).attr("fill", "#4d5e6e").attr("font-size", 11)
+        svg.append("text").attr("x", margin.left).attr("y", 12).attr("fill", "#667085").attr("font-size", 11)
           .text("Share of daily consumption");
         svg.append("rect").attr("x", x(17)).attr("y", margin.top).attr("width", x(20) - x(17))
-          .attr("height", height - margin.top - margin.bottom).attr("fill", "#e8eff5");
+          .attr("height", height - margin.top - margin.bottom).attr("fill", "#ffe8bd");
         svg.append("g").attr("class", "axis").attr("transform", `translate(0, ${height - margin.bottom})`)
           .call(d3.axisBottom(x).tickValues([0, 6, 12, 18, 24]).tickFormat(h => `${h}:00`).tickSizeOuter(0));
         svg.append("g").attr("class", "axis").attr("transform", `translate(${margin.left}, 0)`)
@@ -573,7 +574,7 @@
       svg.append("g").attr("class", "axis").attr("transform", `translate(0, ${top - 10})`)
         .call(d3.axisTop(x).ticks(5, ".0%").tickSize(0));
       svg.append("text").attr("x", 1045).attr("y", top - 14).attr("text-anchor", "end")
-        .attr("fill", "#4d5e6e").attr("font-size", 13).text("Peak concentration");
+        .attr("fill", "#667085").attr("font-size", 13).text("Peak concentration");
 
       data.forEach((routine, index) => {
         const row = svg.append("g").attr("class", "row").attr("data-id", routine.id)
@@ -594,7 +595,7 @@
           { label: "5–8 pm", share: routine.peakShare, color: routine.color, y: 55 }
         ].forEach(bar => {
           row.append("text").attr("x", x(0) - 18).attr("y", bar.y + 13).attr("text-anchor", "end")
-            .attr("fill", "#4d5e6e").attr("font-size", 14).text(bar.label);
+            .attr("fill", "#667085").attr("font-size", 14).text(bar.label);
           row.append("rect").attr("x", x(0)).attr("y", bar.y).attr("width", x.range()[1] - x(0))
             .attr("height", 16).attr("rx", 4).attr("fill", "#eaf0f4");
           row.append("rect").attr("x", x(0)).attr("y", bar.y).attr("width", x(bar.share) - x(0))
@@ -605,7 +606,7 @@
         });
 
         row.append("text").attr("x", 1045).attr("y", 55).attr("text-anchor", "end").attr("font-size", 28)
-          .attr("font-weight", 700).attr("fill", routine.leverage > 1 ? routine.color : "#4d5e6e")
+          .attr("font-weight", 700).attr("fill", routine.leverage > 1 ? routine.color : "#667085")
           .text(`×${multiplier(routine.leverage)}`);
         row.append("g").attr("class", "run-marks");  // inter-run range and the run picked in section 3
       });
@@ -640,8 +641,8 @@
       electricheater: "heat",
       vacuumcleaner: "plug", other: "plug", appliance: "plug", dehumidifier: "plug"
     };
-    const GROUP_COLOR = { cold: "#9bb7c9", heat: "#9b526b", laundry: "#507c76", dish: "#3f6fb0",
-      cook: "#b0517e", kettle: "#58698c", plug: "#8a83a6" };
+    const GROUP_COLOR = { cold: "#9bb7c9", heat: "#d0473d", laundry: "#e5813b", dish: "#3f6fb0",
+      cook: "#b0517e", kettle: "#e2b33c", plug: "#8a83a6" };
     const GROUP_ORDER = ["cold", "heat", "laundry", "dish", "cook", "kettle", "plug"];
     const LABEL = { fridgefreezer: "Fridge-freezer", washingmachine: "Washing machine", washingmachinetumbledrier: "Washer-dryer",
       tumbledrier: "Tumble dryer", vacuumcleaner: "Vacuum", electricheater: "Electric heater", electricoven: "Electric oven",
@@ -654,7 +655,7 @@
     const fmtTip = d3.utcFormat("%a %d %b %Y, %H:%M");
     const fmtRange = d3.utcFormat("%d %b %Y");
     const TEMP_RANGE = [15, 25];
-    const tempColor = d3.scaleSequential(d3.interpolatePuBu).domain(TEMP_RANGE).clamp(true);
+    const tempColor = d3.scaleSequential(d3.interpolateYlOrRd).domain(TEMP_RANGE).clamp(true);
     function rampSwatches(scale, min, max) {
       return d3.range(5).map(i => `<span style="background:${scale(min + (max - min) * i / 4)}"></span>`).join("");
     }
@@ -756,10 +757,10 @@
       fg.append("g").attr("class", "bands").attr("clip-path", "url(#clip)");
       fg.append("g").attr("class", "areas").attr("clip-path", "url(#clip)");
       fg.append("path").attr("class", "mains").attr("clip-path", "url(#clip)").attr("fill", "none")
-        .attr("stroke", "#1b2938").attr("stroke-width", 1.2);
+        .attr("stroke", "#263238").attr("stroke-width", 1.2);
       fg.append("g").attr("class", "axis xa").attr("transform", `translate(0,${dims.hf})`);
       fg.append("g").attr("class", "axis ya");
-      fg.append("line").attr("class", "rule").attr("y1", 0).attr("y2", dims.hf).attr("stroke", "#1b2938")
+      fg.append("line").attr("class", "rule").attr("y1", 0).attr("y2", dims.hf).attr("stroke", "#263238")
         .attr("stroke-dasharray", "3 3").attr("visibility", "hidden");
       const hit = fg.append("rect").attr("class", "hit").attr("width", dims.w).attr("height", dims.hf)
         .attr("fill", "transparent").style("cursor", "grab");
@@ -772,7 +773,7 @@
         .attr("y", i * dims.rowH + dims.rowH / 2 + 3).attr("text-anchor", "end")
         .text(r.replace("livingroom", "living rm").replace("bathroom", "bath")));
       tg.append("g").attr("class", "cells");
-      tg.append("line").attr("class", "rule").attr("y1", 0).attr("y2", ht).attr("stroke", "#1b2938")
+      tg.append("line").attr("class", "rule").attr("y1", 0).attr("y2", ht).attr("stroke", "#263238")
         .attr("stroke-dasharray", "3 3").attr("visibility", "hidden");
 
       const hc = dims.hc, strip = dims.strip;
@@ -796,7 +797,7 @@
 
       brush = d3.brushX().extent([[0, 0], [dims.w, hc + strip + 2]]).on("brush end", brushed);
       cg.append("g").attr("class", "brush").call(brush)
-        .call(g => g.select(".selection").attr("fill", "#3d7583").attr("fill-opacity", 0.12).attr("stroke", "#3d7583"));
+        .call(g => g.select(".selection").attr("fill", "#1685b0").attr("fill-opacity", 0.12).attr("stroke", "#1685b0"));
 
       zoom = d3.zoom().scaleExtent([1, (full[1] - full[0]) / (3 * 3600e3)])
         .translateExtent([[0, 0], [dims.w, dims.hf]]).extent([[0, 0], [dims.w, dims.hf]]).on("zoom", zoomed);
@@ -860,7 +861,7 @@
       fg.select(".bands").selectAll("rect").data(bandDays).join("rect")
         .attr("x", d => x(new Date(+d + 17 * 3600e3)))
         .attr("width", d => x(new Date(+d + 20 * 3600e3)) - x(new Date(+d + 17 * 3600e3)))
-        .attr("y", 0).attr("height", dims.hf).attr("fill", "#e8eff5");
+        .attr("y", 0).attr("height", dims.hf).attr("fill", "#ffe8bd");
 
       const stack = d3.stack().keys(app.keys)(rows);
       const area = d3.area().x(d => x(d.data.t)).y0(d => y(d[0])).y1(d => y(d[1]))
@@ -1064,7 +1065,7 @@
     function buttonGroup(target, groups) {
       groups.forEach(g => {
         const div = d3.select(target).append("div").attr("class", "group");
-        div.append("span").attr("class", "note").style("font-weight", 600).style("color", "#1b2938").text(g.label);
+        div.append("span").attr("class", "note").style("font-weight", 600).style("color", "#263238").text(g.label);
         div.selectAll("button").data(g.options).join("button").attr("type", "button").attr("data-key", g.key).text(g.text)
           .on("click", (event, v) => { solar[g.key] = v; drawSolar(); });
       });
@@ -1084,7 +1085,7 @@
     function drawMap() {
       const rows = solar.areas.filter(scenarioOf);
       const [lo, hi] = d3.extent(rows, d => d.kwh_per_kwp_year);
-      const color = d3.scaleSequential(d3.interpolateBlues).domain([lo - (hi - lo) * 0.6, hi]);
+      const color = d3.scaleSequential(d3.interpolateYlOrBr).domain([lo - (hi - lo) * 0.6, hi]);
       const radius = d3.scaleSqrt().domain([0, 186]).range([9, 34]);
 
       d3.select("#map-key").html(
@@ -1108,7 +1109,7 @@
         const on = solar.area === d.area;
         const money = d.typical_total_pounds_year == null ? "partial year" : `${pounds(d.typical_total_pounds_year)}/yr per home`;
         L.circleMarker([meta.at[1], meta.at[0]], {
-          radius: radius(d.homes), color: on ? "#1b2938" : "#ffffff", weight: on ? 3 : 1.5,
+          radius: radius(d.homes), color: on ? "#263238" : "#ffffff", weight: on ? 3 : 1.5,
           fillColor: color(d.kwh_per_kwp_year), fillOpacity: solar.area && !on ? 0.4 : 0.9
         })
           .bindTooltip(`<b>${meta.name}</b><br>${kwh(d.kwh_per_kwp_year)} kWh/kWp · ${money}`, {
@@ -1138,7 +1139,7 @@
         panel.append("h4").text(meta.name);
         panel.append("div").attr("class", "note").text(`Solar modelled at ${meta.town}`);
         if (d.typical_total_pounds_year == null) {
-          panel.append("p").attr("class", "big").style("color", "#4d5e6e").text("No yearly value");
+          panel.append("p").attr("class", "big").style("color", "#667085").text("No yearly value");
           panel.append("div").attr("class", "note")
             .text("Fife joined the study in December 2017 and has no autumn readings.");
         } else {
@@ -1198,7 +1199,7 @@
         .force("y", d3.forceY(n => mid.get(n.d.area)).strength(0.08))
         .force("collide", d3.forceCollide(5.6))
         .stop().tick(160);
-      const fill = d => d.hometype === "flat" ? "#6d5b87" : "#3a6ea5";
+      const fill = d => d.hometype === "flat" ? "#d08a3a" : "#3a6ea5";
 
       const root = d3.select("#solar-homes-plot");
       root.selectAll("*").remove();
@@ -1209,11 +1210,11 @@
       svg.append("g").attr("class", "axis").attr("transform", `translate(0, ${height - m.bottom})`)
         .call(d3.axisBottom(x).ticks(8, ".0%").tickSizeOuter(0));
       svg.append("text").attr("x", width - m.right).attr("y", height - 2).attr("text-anchor", "end")
-        .attr("font-size", 12).attr("fill", "#4d5e6e").text("Share of home electricity covered by solar");
+        .attr("font-size", 12).attr("fill", "#667085").text("Share of home electricity covered by solar");
       order.forEach(a => {
         svg.append("text").attr("x", m.left - 14).attr("y", mid.get(a) + 4).attr("text-anchor", "end")
           .attr("font-size", 13).attr("font-weight", solar.area === a ? 700 : 400)
-          .attr("fill", !solar.area || solar.area === a ? "#1b2938" : "#a8b5bf").text(AREAS[a].name);
+          .attr("fill", !solar.area || solar.area === a ? "#263238" : "#a8b5bf").text(AREAS[a].name);
       });
       const pick = d => {
         solar.home = d.homeid;
@@ -1226,7 +1227,7 @@
         .attr("cy", d => d.py)
         .attr("r", d => d.homeid === solar.home ? 8 : 5)
         .attr("fill", d => d.full_year ? fill(d) : "white")
-        .attr("stroke", d => d.homeid === solar.home ? "#1b2938" : fill(d))
+        .attr("stroke", d => d.homeid === solar.home ? "#263238" : fill(d))
         .attr("stroke-width", d => d.homeid === solar.home ? 3 : 1.5)
         .attr("opacity", d => !solar.area || d.area === solar.area || d.homeid === solar.home ? 1 : 0.18)
         .on("click", (event, d) => pick(d))
@@ -1288,7 +1289,7 @@
       svg.append("g").attr("class", "axis grid").attr("transform", `translate(${m.left}, 0)`)
         .call(d3.axisLeft(y).ticks(5).tickSize(-(width - m.left - m.right)).tickFormat(""));
       svg.append("g").attr("class", "axis").attr("transform", `translate(${m.left}, 0)`).call(d3.axisLeft(y).ticks(5));
-      svg.append("text").attr("x", m.left).attr("y", 11).attr("font-size", 11).attr("fill", "#4d5e6e").text("kWh in the month");
+      svg.append("text").attr("x", m.left).attr("y", 11).attr("font-size", 11).attr("fill", "#667085").text("kWh in the month");
       svg.append("g").attr("class", "axis").attr("transform", `translate(0, ${height - m.bottom})`)
         .call(d3.axisBottom(x).tickSizeOuter(0));
       data.forEach(d => {
@@ -1299,18 +1300,18 @@
           return;
         }
         g.append("rect").attr("x", inner("pv")).attr("width", inner.bandwidth()).attr("y", y(d.pv))
-          .attr("height", y(0) - y(d.pv)).attr("rx", 3).attr("fill", "#718bba");
+          .attr("height", y(0) - y(d.pv)).attr("rx", 3).attr("fill", "#f2c94c");
         g.append("rect").attr("x", inner("saved")).attr("width", inner.bandwidth()).attr("y", y(d.saved))
-          .attr("height", y(0) - y(d.saved)).attr("rx", 3).attr("fill", "#3c715f");
+          .attr("height", y(0) - y(d.saved)).attr("rx", 3).attr("fill", "#159b83");
         g.append("line").attr("x1", 0).attr("x2", x.bandwidth()).attr("y1", y(d.load)).attr("y2", y(d.load))
-          .attr("stroke", "#1b2938").attr("stroke-width", 2.5);
+          .attr("stroke", "#263238").attr("stroke-width", 2.5);
         g.append("rect").attr("width", x.bandwidth()).attr("y", m.top).attr("height", y(0) - m.top).attr("fill", "transparent")
           .append("title").text(`${d.name} (average of ${d.days} days)\nGenerated: ${kwh(d.pv)} kWh\n` +
             `Used at home: ${kwh(d.saved)} kWh = ${pounds(d.saved * h.price_pence / 100)}\nHome’s use: ${kwh(d.load)} kWh`);
       });
     }
 
-    const solarColor = name => name === "All" ? "#1b2938" : routines[SOLAR_ROUTINE[name]].color;
+    const solarColor = name => name === "All" ? "#263238" : routines[SOLAR_ROUTINE[name]].color;
     const solarName = name => name === "All" ? "All home-days" : routines[SOLAR_ROUTINE[name]].name;
 
     function drawRoutineBars() {
@@ -1334,7 +1335,7 @@
         [{ v: d.solar_share_of_use, y: 12, opacity: 0.45, label: "all-day use" },
          { v: d.solar_share_of_peak, y: 34, opacity: 1, label: "5–8 pm use" }].forEach(b => {
           row.append("text").attr("x", bx(0) - 12).attr("y", b.y + 13).attr("text-anchor", "end")
-            .attr("fill", "#4d5e6e").attr("font-size", 13).text(b.label);
+            .attr("fill", "#667085").attr("font-size", 13).text(b.label);
           row.append("rect").attr("x", bx(0)).attr("y", b.y).attr("width", bx(1) - bx(0)).attr("height", 16).attr("rx", 4).attr("fill", "#eaf0f4");
           row.append("rect").attr("x", bx(0)).attr("y", b.y).attr("width", bx(b.v) - bx(0)).attr("height", 16).attr("rx", 4)
             .attr("fill", solarColor(d.routine)).attr("opacity", b.opacity)
@@ -1374,7 +1375,7 @@
       d3.select("#multi-n").text(runs.length);
 
       const div = d3.select("#multi-routine").append("div").attr("class", "group");
-      div.append("span").attr("class", "note").style("font-weight", 600).style("color", "#1b2938").text("Routine");
+      div.append("span").attr("class", "note").style("font-weight", 600).style("color", "#263238").text("Routine");
       div.selectAll("button").data(Object.keys(MULTI_IDS)).join("button").attr("type", "button").text(multiName)
         .on("click", (event, v) => { multi.routine = v; drawMultiverse(); });
       d3.select("#multi-settings").on("change", drawMultiCurve);
@@ -1431,8 +1432,8 @@
         .style("overflow", "hidden").attr("viewBox", `0 0 ${width} ${height}`);
       svg.selectAll("*").remove();
 
-      svg.append("text").attr("x", 12).attr("y", 14).attr("font-size", 12).attr("font-weight", 600).attr("fill", "#1b2938").text("Peak concentration");
-      const key = svg.append("g").attr("transform", `translate(${left + 6},14)`).attr("font-size", 12).attr("fill", "#1b2938");
+      svg.append("text").attr("x", 12).attr("y", 14).attr("font-size", 12).attr("font-weight", 600).attr("fill", "#263238").text("Peak concentration");
+      const key = svg.append("g").attr("transform", `translate(${left + 6},14)`).attr("font-size", 12).attr("fill", "#263238");
       key.append("circle").attr("cx", 0).attr("cy", -4).attr("r", 4.5).attr("fill", color);
       key.append("text").attr("x", 10).attr("y", 0).text("k-means run");
       key.append("circle").attr("cx", 100).attr("cy", -4).attr("r", 4).attr("fill", "white").attr("stroke", color).attr("stroke-width", 1.8);
@@ -1445,9 +1446,9 @@
         if (gi % 2 === 0) svg.append("rect").attr("x", 6).attr("y", top).attr("width", width - 6).attr("height", h)
           .attr("rx", 4).attr("fill", "#f4f7f9");
         svg.append("text").attr("x", 14).attr("y", top + h / 2 + 4).attr("font-size", 12).attr("font-weight", 600)
-          .attr("fill", "#1b2938").text(c.label);
+          .attr("fill", "#263238").text(c.label);
       });
-      svg.append("text").attr("x", 14).attr("y", stripTop - 12).attr("font-size", 12).attr("fill", "#4d5e6e")
+      svg.append("text").attr("x", 14).attr("y", stripTop - 12).attr("font-size", 12).attr("fill", "#667085")
         .text("Run settings");
 
       const run = svg.append("g").selectAll("g").data(data).join("g").attr("class", "run").style("cursor", "pointer")
@@ -1467,26 +1468,26 @@
       guide.selectAll("line").data(rows).join("line").attr("x1", left).attr("x2", width - right)
         .attr("y1", (r, i) => rowY(r, i) + rowH / 2).attr("y2", (r, i) => rowY(r, i) + rowH / 2).attr("stroke", "#e2e7ed");
       guide.selectAll("text").data(rows).join("text").attr("x", left - 10).attr("y", (r, i) => rowY(r, i) + rowH / 2 + 4)
-        .attr("text-anchor", "end").attr("font-size", 11.5).attr("fill", "#4d5e6e").text(r => r.c.text(r.o));
+        .attr("text-anchor", "end").attr("font-size", 11.5).attr("fill", "#667085").text(r => r.c.text(r.o));
 
       svg.append("g").attr("transform", `translate(${left},0)`).call(d3.axisLeft(y).ticks(6).tickFormat(v => `×${v}`))
         .call(g => g.select(".domain").remove()).call(g => g.selectAll("line").attr("stroke", "#c3ccd5"))
-        .selectAll("text").attr("font-size", 12).attr("fill", "#4d5e6e");
+        .selectAll("text").attr("font-size", 12).attr("fill", "#667085");
       svg.append("line").attr("x1", left).attr("x2", width - right).attr("y1", y(1)).attr("y2", y(1))
         .attr("stroke", "#9aa5ae").attr("stroke-dasharray", "4 4");
       svg.append("text").attr("x", width - right).attr("y", y(1) + 16).attr("text-anchor", "end").attr("font-size", 12)
-        .attr("fill", "#4d5e6e").text("×1 means equal peak and all-day shares");
+        .attr("fill", "#667085").text("×1 means equal peak and all-day shares");
 
       run.raise();
       run.append("circle").attr("cx", cx).attr("cy", d => y(d.row.leverage))
         .attr("r", d => d.run.is_reference ? 6 : 4.5)
         .attr("fill", d => d.run.is_reference ? "#d0362b" : d.run.algorithm === "kmeans" ? color : "white")
-        .attr("stroke", d => d.run.run_id === multi.run && !d.run.is_reference ? "#1b2938" : d.run.is_reference ? "white" : color)
+        .attr("stroke", d => d.run.run_id === multi.run && !d.run.is_reference ? "#263238" : d.run.is_reference ? "white" : color)
         .attr("stroke-width", d => d.run.run_id === multi.run ? 2.2 : 1.8);
       run.selectAll(".tick-mark").data(d => rows.map((r, i) => ({ d, r, i })).filter(t => String(t.d.run[t.r.c.key]) === String(t.r.o)))
         .join("circle").attr("class", "tick-mark").attr("cx", t => cx(t.d)).attr("cy", t => rowY(t.r, t.i) + rowH / 2)
         .attr("r", t => t.d.run.run_id === multi.run || t.d.run.is_reference ? 4 : 3.2)
-        .attr("fill", t => t.d.run.is_reference ? "#d0362b" : t.d.run.run_id === multi.run ? "#1b2938" : "#8a96a3");
+        .attr("fill", t => t.d.run.is_reference ? "#d0362b" : t.d.run.run_id === multi.run ? "#263238" : "#8a96a3");
     }
 
     function drawMultiEffect() {
@@ -1513,7 +1514,7 @@
       p.append("circle").attr("r", 6).attr("fill", "white").attr("stroke", multiColor(multi.routine)).attr("stroke-width", 2.5)
         .append("title").text(d => `${d.c.text(d.o)}: median peak concentration ×${lev(d.v)}`);
       // Put values on the right so nearby dots do not cover their labels.
-      row.append("text").attr("x", width - right + 24).attr("y", 4).attr("font-size", 12).attr("fill", "#1b2938")
+      row.append("text").attr("x", width - right + 24).attr("y", 4).attr("font-size", 12).attr("fill", "#263238")
         .text(d => d.points.map(pt => `${d.c.text(pt.o)} ×${lev(pt.v)}`).join("   ·   "));
     }
 
@@ -1539,7 +1540,7 @@
           : "<b>Selected run: no matching group.</b>";
         d3.select(`#cards .card[data-id="${id}"] .run-range`).html(selected);
         d3.select(`#cards .card[data-id="${id}"] .run-overlay`).selectAll("path").data(!isRef && row ? [row] : []).join("path")
-          .attr("d", r => state.cardLine(HOUR_COLS.map(h => r[h]))).attr("fill", "none").attr("stroke", "#1b2938")
+          .attr("d", r => state.cardLine(HOUR_COLS.map(h => r[h]))).attr("fill", "none").attr("stroke", "#263238")
           .attr("stroke-width", 2).attr("stroke-dasharray", "5 4");
 
         const g = d3.select(`#peak-chart .row[data-id="${id}"] .run-marks`);
@@ -1549,15 +1550,15 @@
         g.append("circle").attr("cx", lx(d3.median(all, d => d.leverage))).attr("cy", 84).attr("r", 4)
           .attr("fill", "white").attr("stroke", routines[id].color).attr("stroke-width", 2);
         g.append("line").attr("x1", lx(1)).attr("x2", lx(1)).attr("y1", 78).attr("y2", 90).attr("stroke", "#9aa5ae");
-        g.append("text").attr("x", 1045).attr("y", 74).attr("text-anchor", "end").attr("font-size", 11).attr("fill", "#4d5e6e")
+        g.append("text").attr("x", 1045).attr("y", 74).attr("text-anchor", "end").attr("font-size", 11).attr("fill", "#667085")
           .text(`range in ${all.length} runs`);
         g.append("title").text(`${routines[id].name}: peak concentration over the ${all.length} runs that match it. ` +
           `Line = range, circle = median, grey tick = ×1.`);
         if (!isRef && row) {
           const x = state.peakX, cap = v => Math.min(x(v), x.range()[1]);
-          g.append("rect").attr("x", cap(row.use_share) - 1.5).attr("y", 19).attr("width", 3).attr("height", 24).attr("fill", "#1b2938");
-          g.append("rect").attr("x", cap(row.peak_share) - 1.5).attr("y", 51).attr("width", 3).attr("height", 24).attr("fill", "#1b2938");
-          g.append("circle").attr("cx", lx(row.leverage)).attr("cy", 84).attr("r", 4).attr("fill", "#1b2938");
+          g.append("rect").attr("x", cap(row.use_share) - 1.5).attr("y", 19).attr("width", 3).attr("height", 24).attr("fill", "#263238");
+          g.append("rect").attr("x", cap(row.peak_share) - 1.5).attr("y", 51).attr("width", 3).attr("height", 24).attr("fill", "#263238");
+          g.append("circle").attr("cx", lx(row.leverage)).attr("cy", 84).attr("r", 4).attr("fill", "#263238");
         }
       });
     }
